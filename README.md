@@ -11,6 +11,8 @@ To write a program to implement the SVM For Spam Mail Detection.
 ```
 Name:Prasanna I
 Reg No:212223220079
+
+```
 ```
 /*
 import pandas as pd
